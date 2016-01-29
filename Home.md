@@ -3,6 +3,20 @@ Welcome to the D.I.T.A wiki!
 Ce site vous référence tout ce dont vous pourriez avoir besoin et s'attaque à tous les aspects du dévelopement indé
 http://www.pixelprospector.com
 ## Ressources:
+###Graphique
+* Quelques ressources d'un vieux jeu qui passe dans le domaine publics libre d'utilisation
+
+  http://www.glitchthegame.com/public-domain-game-art/
+
+* Celui-là est un site un peu plus compliqué aux niveaux des licenses, la page (comme toute les pages) vous amène sur les       differentes types de licenses présente sur le site et comment on peur les utiliser l'aventage est qu'il a du contenu pour tout et est référencier a plusieurs endroit.
+ 
+    http://opengameart.org/content/faq#q-proprietary
+
+   **(tltr: Le site a des ressources pour a peu près tout ce dont on a besoin mais il y a plusieurs type de licenses** 
+
+* Site à icones $ crédit comme ça "Icons made by {author;}. Available on http://game-icons.net"
+
+     http://game-icons.net/about.html
 ### Son
 * Ce premier site est un site de bruitage, dessus l'on a accès à des sons gratuit on peu les ddls au format mp3
  Le liens amène sur les condition d'utilisation.
