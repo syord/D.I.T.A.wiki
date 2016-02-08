@@ -16,7 +16,7 @@ http://www.pixelprospector.com
 
 * Site à icones $ crédit comme ça "Icons made by {author;}. Available on http://game-icons.net"
 
-     http://game-icons.net/about.html
+* Site de création de pixel art http://pixelartor.com
 ### Son
 * Ce premier site est un site de bruitage, dessus l'on a accès à des sons gratuit on peu les ddls au format mp3
  Le liens amène sur les condition d'utilisation.
